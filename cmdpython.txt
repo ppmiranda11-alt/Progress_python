@@ -1,0 +1,59 @@
+https://github.com/ppmiranda11-alt/Progress_python
+
+aula01.py
+input(): pede uma informação ao usuário 
+int(): transforma o texto digitado em número inteiro (ex: 3)
+float(): transforma o texto digitado em número com casas decimais (ex:1500.50)
+print(f"..."): exibe mensagens na tela misturando texto e variáveis dentro de {}.
+:.2f: formata um número decimal para mostrar exatamente 2 casas depois do ponto (ideal para reais)
+/
+aula02.py
+meta = float(input("Qual é a sua meta de economia no mês? R$"))
+guardado = float(input("Quanto voce conseguiu guardar este mês? R$"))
+if guardado >= meta:
+    print("Parabens! Voçe bateu sua meta financeira do mês")
+elif guardado >= meta /2:
+    print("Bom progresso! voçe já passou da metade da sua meta")
+else:
+    print("Foco total! Ainda falta bastante, segure os gastos.")
+/
+aula03.py
+total_gasto = 0
+valor = -1
+
+while valor != 0:
+    valor = float(input("Digite o valor do gasto ( ou 0 para encerrar): R$"))
+    total_gasto = total_gasto + valor
+print(f"total gasto hoje: R$ {total_gasto:.2f}")
+/
+aula04.py
+gastos =[]
+
+for i in range(1, 4):
+    valor = float(input(f"Digite o gasto {i}: R$ "))
+    gastos.append(valor)
+
+print(f"lista completa: {gastos}")
+print(f"maior gasto: R$ {max(gastos):.2f}")
+print(f"total gasto: R$ {sum(gastos):.2f}")
+print(f"quantidade de itens: {len(gastos)}")
+
+--- REGRA DA ESCADINHA (INDENTACAO) ---
+1. Terminou a linha com dois pontos (:)? A linha de baixo ganha 1 Tab (4 espacos) para a direita.
+   Exemplos: if, elif, else, for, while.
+2. Comando dentro de outro comando? Ganha 2 Tabs (ex: um if dentro de um while).
+3. Quer sair do bloco e voltar para a esquerda? Selecione a linha e aperte Shift + Tab.
+4. Tudo que fica encostado na margem esquerda roda apenas uma vez (fora da repeticao).
+\
+aula06.py
+def nome_funcao(parametros): cria um bloco de  codigo reaproveitavel.
+return: devolve o resultado da conta para voce guardar em uma variavel.
+
+def aplicar_desconto(preco, porcentagem):
+    desconto = preco * (porcentagem / 100)
+    valor_final = preco - desconto
+    return valor_final
+notebook = aplicar_desconto(3000, 10)
+curso = aplicar_desconto(200, 25)
+print(f"notebook com 10% off: R$ {notebook:.2f}")
+print(f"curso com 25% off: R$ {curso:.2f}")
